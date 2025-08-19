@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare Pharmacy - Your Health Partner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-prescription-bottle-alt"></i>
+                    <span>MediCare</span>
+                </a>
+            </div>
+            
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search medicines...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="user-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Your Health Is Our <span>Priority</span></h1>
+                <p>Get authentic medicines delivered to your doorstep or visit our store for personalized care.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Shop Now</a>
+                    <a href="#services" class="btn btn-secondary">Our Services</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-pharmacist.png" alt="Pharmacist" class="floating">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-card">
+                <div class="feature-icon pulse">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>100% Authentic</h3>
+                <p>Guaranteed genuine medicines from trusted manufacturers</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon pulse">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h3>Fast Delivery</h3>
+                <p>Same day delivery available for urgent medications</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon pulse">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <h3>Expert Advice</h3>
+                <p>Consult with our licensed pharmacists anytime</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon pulse">
+                    <i class="fas fa-percentage"></i>
+                </div>
+                <h3>Discounts</h3>
+                <p>Special offers for regular customers and seniors</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="prescription">Prescription Drugs</button>
+                <button class="filter-btn" data-filter="otc">OTC Medicines</button>
+                <button class="filter-btn" data-filter="wellness">Wellness</button>
+                <button class="filter-btn" data-filter="personal-care">Personal Care</button>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product cards will be loaded here dynamically -->
+            </div>
+            
+            <div class="view-more">
+                <button class="btn btn-outline">View All Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card slide-up">
+                    <div class="service-icon">
+                        <i class="fas fa-prescription"></i>
+                    </div>
+                    <h3>Prescription Refills</h3>
+                    <p>Easy online refills with automatic reminders for your convenience.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card slide-up">
+                    <div class="service-icon">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <h3>Vaccinations</h3>
+                    <p>Get your flu shots and other vaccinations without an appointment.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card slide-up">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Health Screenings</h3>
+                    <p>Blood pressure, cholesterol, and glucose level checks available.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card slide-up">
+                    <div class="service-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>Medication Therapy</h3>
+                    <p>Personalized medication reviews with our pharmacists.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prescription Upload Section -->
+    <section class="prescription-upload">
+        <div class="container">
+            <div class="upload-content">
+                <h2>Upload Your Prescription</h2>
+                <p>Skip the wait! Upload your prescription and we'll have your medications ready when you arrive.</p>
+                <div class="upload-options">
+                    <div class="upload-option">
+                        <i class="fas fa-camera"></i>
+                        <span>Take Photo</span>
+                    </div>
+                    <div class="upload-option">
+                        <i class="fas fa-upload"></i>
+                        <span>Upload File</span>
+                    </div>
+                </div>
+            </div>
+            <div class="upload-image">
+                <img src="images/prescription-upload.png" alt="Upload Prescription" class="rotate">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-image">
+                <img src="images/pharmacy-inside.jpg" alt="Our Pharmacy">
+            </div>
+            <div class="about-content">
+                <h2 class="section-title">About MediCare Pharmacy</h2>
+                <p>Founded in 2005, MediCare Pharmacy has been serving the community with dedication and care. Our team of licensed pharmacists and healthcare professionals are committed to providing personalized service and expert advice.</p>
+                <p>We stock a wide range of prescription medications, over-the-counter products, and health essentials to meet all your family's needs.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3 class="counter" data-target="18">0</h3>
+                        <p>Years of Service</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="counter" data-target="25000">0</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="counter" data-target="5000">0</h3>
+                        <p>Products Available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"The staff at MediCare is incredibly knowledgeable and always takes time to answer my questions. Their delivery service has been a lifesaver when I was too sick to leave home."</p>
+                        <div class="testimonial-author">
+                            <img src="images/customer1.jpg" alt="Sarah J.">
+                            <div class="author-info">
+                                <h4>Sarah J.</h4>
+                                <span>Regular Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"I appreciate how MediCare keeps track of all my family's prescriptions and reminds me when refills are due. It takes the stress out of medication management."</p>
+                        <div class="testimonial-author">
+                            <img src="images/customer2.jpg" alt="Michael T.">
+                            <div class="author-info">
+                                <h4>Michael T.</h4>
+                                <span>Family Account</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"As a senior with multiple medications, I rely on MediCare's medication therapy management service. They've helped simplify my regimen and saved me money too!"</p>
+                        <div class="testimonial-author">
+                            <img src="images/customer3.jpg" alt="Evelyn R.">
+                            <div class="author-info">
+                                <h4>Evelyn R.</h4>
+                                <span>Senior Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-info">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Address</h3>
+                        <p>123 Health Street, Medical City, MC 12345</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Phone</h3>
+                        <p>(123) 456-7890</p>
+                        <p>24/7 Pharmacy Line: (123) 456-7891</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Email</h3>
+                        <p>info@medicarepharmacy.com</p>
+                        <p>prescriptions@medicarepharmacy.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Hours</h3>
+                        <p>Monday-Friday: 8:00 AM - 9:00 PM</p>
+                        <p>Saturday: 9:00 AM - 6:00 PM</p>
+                        <p>Sunday: 10:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Send Us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="">Select Subject</option>
+                            <option value="prescription">Prescription Question</option>
+                            <option value="product">Product Inquiry</option>
+                            <option value="service">Service Question</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>MediCare Pharmacy</h3>
+                    <p>Your trusted partner in health and wellness. Providing quality care since 2005.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Prescription Refills</a></li>
+                        <li><a href="#">Medication Therapy</a></li>
+                        <li><a href="#">Vaccinations</a></li>
+                        <li><a href="#">Health Screenings</a></li>
+                        <li><a href="#">Home Delivery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get health tips and special offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 MediCare Pharmacy. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
